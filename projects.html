@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Projects — Bliize</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html">Bliize</a>
+      <nav class="nav">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="projects.html">Projects</a>
+        <a class="btn" href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <h1>Projects</h1>
+
+    <div class="filters" role="tablist" aria-label="Project categories">
+      <button class="filter-btn active" data-tag="all">All</button>
+      <button class="filter-btn" data-tag="commercial">Commercial</button>
+      <button class="filter-btn" data-tag="residential">Residential</button>
+      <button class="filter-btn" data-tag="civic">Civic</button>
+    </div>
+
+    <div class="grid cols-3">
+      <figure class="project-card reveal" data-tags="commercial,office">
+        <img src="assets/project1.svg" alt="Urban Office Tower">
+        <figcaption>
+          <h4>Urban Office Tower</h4>
+          <p>Commercial office tower with podium plaza.</p>
+        </figcaption>
+      </figure>
+
+      <figure class="project-card reveal" data-tags="residential">
+        <img src="assets/project2.svg" alt="Riverside Residence">
+        <figcaption>
+          <h4>Riverside Residence</h4>
+          <p>Private riverside residence with terraces.</p>
+        </figcaption>
+      </figure>
+
+      <figure class="project-card reveal" data-tags="civic">
+        <img src="assets/project3.svg" alt="Community Center">
+        <figcaption>
+          <h4>Community Center</h4>
+          <p>Multi-use civic building for local events.</p>
+        </figcaption>
+      </figure>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">Bliize</div>
+      <div class="footer-nav">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="projects.html">Projects</a>
+      </div>
+      <small>&copy; 2025 Bliize — All rights reserved.</small>
+    </div>
+  </footer>
+  <script src="scripts.js" defer></script>
+</body>
+</html>

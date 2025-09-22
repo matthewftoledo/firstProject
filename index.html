@@ -1,0 +1,145 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Bliize — Architecture & Construction</title>
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header" id="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html">Bliize</a>
+
+      <button class="nav-toggle" id="navToggle" aria-label="Open menu" aria-expanded="false">
+        <span class="hamburger"></span>
+      </button>
+
+      <nav class="nav" id="siteNav" aria-label="Primary">
+        <a href="index.html" class="nav-link">Home</a>
+        <a href="about.html" class="nav-link">About</a>
+        <a href="#projects" class="nav-link">Projects</a>
+        <a href="#services" class="nav-link">Services</a>
+        <a class="btn nav-cta" href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- HERO -->
+    <section class="hero">
+      <div class="hero-overlay"></div>
+      <div class="container hero-inner">
+        <div class="hero-copy reveal">
+          <span class="eyebrow">Architecture • Construction • Design</span>
+          <h1>Building landmarks that last generations</h1>
+          <p class="lead">Expert architectural design and construction services for commercial and residential projects — thoughtful design, precise delivery.</p>
+          <div class="hero-cta">
+            <a class="btn primary" href="#projects">Our Projects</a>
+            <a class="btn ghost" href="about.html">Learn More</a>
+          </div>
+        </div>
+
+        <div class="hero-media reveal">
+          <img src="assets/hero-placeholder.svg" alt="Architectural illustration" loading="lazy">
+        </div>
+      </div>
+    </section>
+
+    <!-- SERVICES -->
+    <section id="services" class="services container">
+      <div class="section-header reveal">
+        <h2>Services</h2>
+        <p class="muted">We provide end-to-end services from concept through construction.</p>
+      </div>
+
+      <div class="grid cols-3 reveal-group">
+        <article class="card">
+          <div class="card-icon">🏛️</div>
+          <h3>Architecture</h3>
+          <p>Concept design, planning and detailed documentation for buildings and interiors.</p>
+        </article>
+
+        <article class="card">
+          <div class="card-icon">🏗️</div>
+          <h3>Construction</h3>
+          <p>Turnkey construction management with strong quality and safety practices.</p>
+        </article>
+
+        <article class="card">
+          <div class="card-icon">🔧</div>
+          <h3>Renovation</h3>
+          <p>Adaptive reuse and sensitive restorations to extend the life of structures.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section id="projects" class="projects container">
+      <div class="section-header reveal">
+        <h2>Featured Projects</h2>
+        <p class="muted">A selection of recent projects showcasing scale, materiality and context.</p>
+      </div>
+
+      <div class="grid cols-3 projects-grid reveal-group">
+        <figure class="project-card">
+          <img src="assets/project1.svg" alt="Urban Office Tower" loading="lazy">
+          <figcaption>
+            <h4>Urban Office Tower</h4>
+            <p class="muted">12 floors of modern office space with public plaza.</p>
+          </figcaption>
+        </figure>
+
+        <figure class="project-card">
+          <img src="assets/project2.svg" alt="Riverside Residence" loading="lazy">
+          <figcaption>
+            <h4>Riverside Residence</h4>
+            <p class="muted">Private residence with landscape integration.</p>
+          </figcaption>
+        </figure>
+
+        <figure class="project-card">
+          <img src="assets/project3.svg" alt="Community Center" loading="lazy">
+          <figcaption>
+            <h4>Community Center</h4>
+            <p class="muted">Multi-use civic building for neighborhood activities.</p>
+          </figcaption>
+        </figure>
+      </div>
+
+      <div class="projects-footer reveal">
+        <a class="btn" href="projects.html">View All Projects</a>
+      </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="cta container">
+      <div class="cta-inner reveal">
+        <h3>Ready to start your project?</h3>
+        <p class="muted">Contact our team for an initial consultation and feasibility study.</p>
+        <a id="contact" class="btn primary" href="mailto:info@bliize.example">Get In Touch</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">Bliize</div>
+      <div class="footer-nav">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="#projects">Projects</a>
+      </div>
+      <small>&copy; 2025 Bliize — All rights reserved.</small>
+    </div>
+  </footer>
+
+  <script src="scripts.js" defer></script>
+</body>
+</html>
